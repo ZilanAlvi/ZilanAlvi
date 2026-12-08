@@ -1,6 +1,6 @@
 <!-- ===================== HEADER ===================== -->
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:00d9ff&height=220&section=header&text=Md.%20Shahanur%20Zilane&fontSize=46&fontColor=ffffff&fontAlignY=36&desc=Machine%20Learning%20%26%20AI%20Engineer&descSize=18&descAlignY=58&animation=fadeIn" width="100%" />
+<img src="assets/header.svg" alt="Md. Shahanur Zilane - Machine Learning & AI Engineer" width="100%" />
 
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=00D9FF&center=true&vCenter=true&width=700&lines=Building+Intelligent+AI+Systems;LLMs+%7C+RAG+%7C+Multimodal+AI;Agentic+AI+%7C+Model+Optimization;From+AI+research+to+real-world+products" alt="Typing SVG" />
@@ -214,4 +214,4 @@ AI-powered **travel assistant** that connects external tools and services throug
   <i>"Building intelligent systems, one experiment at a time."</i>
 </p>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00d9ff,50:203a43,100:0f2027&height=120&section=footer" width="100%" />
+<img src="assets/footer.svg" alt="" width="100%" />
