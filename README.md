@@ -195,9 +195,6 @@ AI-powered **travel assistant** that connects external tools and services throug
   <img width="49%" src="metrics/languages.svg" alt="Top Languages" />
 </p>
 
-<p align="center">
-  <img src="metrics/calendar.svg" alt="Contribution Calendar" width="100%" />
-</p>
 
 <!-- ===================== CONTRIBUTION SNAKE ===================== -->
 
