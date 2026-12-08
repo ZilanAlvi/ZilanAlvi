@@ -1,6 +1,6 @@
 <!-- ===================== HEADER ===================== -->
 
-<img src="assets/header.svg" alt="Md. Shahanur Zilane - Machine Learning & AI Engineer" width="100%" />
+<img src="assets/header.svg?v=3" alt="Md. Shahanur Zilane - Machine Learning & AI Engineer" width="100%" />
 
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=00D9FF&center=true&vCenter=true&width=700&lines=Building+Intelligent+AI+Systems;LLMs+%7C+RAG+%7C+Multimodal+AI;Agentic+AI+%7C+Model+Optimization;From+AI+research+to+real-world+products" alt="Typing SVG" />
@@ -215,4 +215,4 @@ AI-powered **travel assistant** that connects external tools and services throug
   <i>"Building intelligent systems, one experiment at a time."</i>
 </p>
 
-<img src="assets/footer.svg" alt="" width="100%" />
+<img src="assets/footer.svg?v=3" alt="" width="100%" />
