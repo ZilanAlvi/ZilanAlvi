@@ -10,7 +10,8 @@
   <a href="https://linkedin.com/in/zilane"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
   <a href="mailto:shahanurzilane3@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" /></a>
   <a href="https://github.com/ZilanAlvi"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" /></a>
-  <img src="https://komarev.com/ghpvc/?username=ZilanAlvi&label=Profile%20Views&color=00d9ff&style=for-the-badge" alt=](https://portfolio-zilane.onrender.com/#projects"Profile Views" />
+  <a href="https://portfolio-zilane.onrender.com/"><img src="https://img.shields.io/badge/Portfolio-00D9FF?style=for-the-badge&logo=googlechrome&logoColor=black" /></a>
+  <img src="https://komarev.com/ghpvc/?username=ZilanAlvi&label=Profile%20Views&color=00d9ff&style=for-the-badge" alt="Profile Views" />
 </p>
 
 <br/>
