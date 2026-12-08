@@ -208,14 +208,6 @@ AI-powered **travel assistant** that connects external tools and services throug
 
 <br/>
 
-<!-- ===================== ACHIEVEMENTS ===================== -->
-
-## 🏆 Achievements
-
-<p align="center">
-  <img src="metrics/achievements.svg" alt="GitHub Achievements" width="100%" />
-</p>
-
 <!-- ===================== FOOTER ===================== -->
 
 <p align="center">
