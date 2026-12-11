@@ -26,7 +26,7 @@
 
 I'm a **Computer Science & Engineering** graduate from **BRAC University**, focused on Machine Learning, AI Engineering, and intelligent systems.
 
-I build practical AI — from fine-tuning and optimizing **Vision-Language Models** to developing **RAG pipelines** and **agentic AI systems**. My work spans production-oriented AI applications, multilingual document intelligence, model deployment, and scalable backend architectures.
+I build practical AI from fine-tuning and optimizing **Vision-Language Models** to developing **RAG pipelines** and **agentic AI systems**. My work spans production-oriented AI applications, multilingual document intelligence, model deployment, and scalable backend architectures.
 
 > *I'm most interested in bridging the gap between AI research and real-world applications.*
 
